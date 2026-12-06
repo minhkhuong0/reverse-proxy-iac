@@ -28,3 +28,8 @@ variable "fingerprint" {
   type        = string
   description = "Fingerprint of key pair"
 }
+
+variable "ssh_public_keys" {
+  type = string
+  description = "Authorized SSH keys"
+}
