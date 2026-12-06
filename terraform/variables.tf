@@ -14,6 +14,11 @@ variable "user_ocid" {
   description = "User's OCID"
 }
 
+variable "compartment_ocid" {
+  type = string
+  description = "Compartment OCID (same as tenancy for root compartment)"
+}
+
 variable "private_key" {
   type        = string
   description = "Private API key"
