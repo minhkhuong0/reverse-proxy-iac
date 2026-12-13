@@ -1,11 +1,5 @@
 terraform {
-  cloud {
-    hostname     = "otf.nhmk.de"
-    organization = "default"
-
-    workspaces {
-      name = "oci"
-    }
+  backend "http" {
   }
   required_providers {
     oci = {
@@ -13,6 +7,7 @@ terraform {
       version = "~> 9.15.0"
     }
   }
+  required_version = "~>1.13.10"
 }
 
 provider "oci" {
