@@ -7,7 +7,7 @@ resource "oci_core_instance" "reverse_proxy" {
   source_details {
     source_type = "image"
     // ubuntu 24.04
-    source_id   = "ocid1.image.oc1.eu-frankfurt-1.aaaaaaaa4ypfpfiyiipc4ruhign4dn7da6vsxr5ippirynajclxnsqvmxqxq"
+    source_id = "ocid1.image.oc1.eu-frankfurt-1.aaaaaaaa4ypfpfiyiipc4ruhign4dn7da6vsxr5ippirynajclxnsqvmxqxq"
   }
 
   create_vnic_details {
