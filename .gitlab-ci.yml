@@ -1,0 +1,6 @@
+include:
+  - component: $CI_SERVER_FQDN/components/opentofu/full-pipeline@5.3.0
+    inputs:
+      opentofu_version: 1.13.11
+
+stages: [validate, test, build, deploy, cleanup]
